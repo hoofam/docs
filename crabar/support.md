@@ -4,7 +4,7 @@ title: crabar Support
 
 # crabar Support
 
-crabar is a Mac app that shows CPU and memory (RAM) usage in the menu bar.
+crabar is a Mac app that shows CPU and memory (RAM) usage in the menu bar. Get it on the [Mac App Store](https://apps.apple.com/app/id6830644456).
 
 ## How to use
 

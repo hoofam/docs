@@ -1,3 +1,3 @@
-| App | Support | Privacy Policy |
-|---|---|---|
-| crabar | https://hoofam.github.io/docs/crabar/support | https://hoofam.github.io/docs/crabar/privacy |
+| App | App Store | Support | Privacy Policy |
+|---|---|---|---|
+| crabar | https://apps.apple.com/app/id6830644456 | https://hoofam.github.io/docs/crabar/support | https://hoofam.github.io/docs/crabar/privacy |
